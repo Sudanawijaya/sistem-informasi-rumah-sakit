@@ -1,0 +1,13 @@
+# Hasil build
+build/
+dist/
+
+# Setelan pribadi NetBeans
+nbproject/private/
+
+# Library diunduh sendiri, lihat lib/README.md
+lib/*.jar
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
