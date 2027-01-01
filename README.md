@@ -39,6 +39,17 @@ Koneksi database diatur di `src/login/koneksi.java`. Nilai bawaannya `localhost:
 
 Jalankan aplikasi dari folder proyek, karena file laporan dibaca dari `src/laporan`.
 
+## Jika aplikasi gagal dibuka
+
+| Gejala | Pemeriksaan |
+| --- | --- |
+| NetBeans menandai referensi rusak | Buka **Project Properties → Libraries**. Cocokkan nama JAR di `lib/` dengan [daftar library](lib/README.md), termasuk akhiran `-bin.jar` pada driver MySQL. |
+| Form login tidak muncul saat F6 | Periksa **Project Properties → Run**. Kelas utama proyek adalah `login.Login1`. Gunakan JDK 8 lalu jalankan **Clean and Build**. |
+| Login gagal terhubung ke database | Pastikan layanan MySQL berjalan dan skema `rumah_sakit` sudah diimpor. Cocokkan host, port, dan pengguna dengan pengaturan koneksi lokal. |
+| Form terbuka tetapi laporan gagal dicetak | Buka proyek dari direktori yang berisi `src/laporan`. Periksa JAR JasperReports, font, dan Groovy di classpath, lalu coba cetak dengan data contoh. |
+
+Konfigurasi bawaan tersedia di [project.properties](nbproject/project.properties). Jangan unggah kredensial lokal atau data pasien asli.
+
 ## Struktur
 
 ```
